@@ -97,8 +97,8 @@ The script takes 2 arguments: your netid, and the name of a folder that will be 
 ```
 cd scripts
 # change this for your netid
-NETID=ptran5
-PROJECT=my_project
+NETID=bbadger
+PROJECT=test_project
 bash 00_mkdir.sh $NETID $PROJECT
 ```
 
